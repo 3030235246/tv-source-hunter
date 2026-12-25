@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T05:25:43Z",
+  "generated_at": "2026-12-25T08:16:10Z",
   "version": "1.0.0",
   "kind": "vod",
   "sources": [
@@ -11,7 +11,7 @@
       "configs": 1,
       "sites": 86,
       "cms_candidates": 7,
-      "cms_valid": 1,
+      "cms_valid": 5,
       "errors": []
     },
     {
@@ -22,7 +22,7 @@
       "configs": 1,
       "sites": 154,
       "cms_candidates": 16,
-      "cms_valid": 9,
+      "cms_valid": 16,
       "errors": []
     },
     {
@@ -33,7 +33,7 @@
       "configs": 1,
       "sites": 160,
       "cms_candidates": 16,
-      "cms_valid": 5,
+      "cms_valid": 10,
       "errors": []
     },
     {
@@ -44,7 +44,7 @@
       "configs": 1,
       "sites": 234,
       "cms_candidates": 1,
-      "cms_valid": 0,
+      "cms_valid": 1,
       "errors": []
     },
     {
@@ -67,52 +67,28 @@
     "site_definitions": 683,
     "filtered_sites": 69,
     "cms_candidates": 40,
-    "cms_valid": 15,
-    "sites_written": 196,
-    "cms_sites": 15,
-    "spider_sites": 181,
+    "cms_valid": 32,
+    "sites_written": 154,
+    "cms_sites": 32,
+    "spider_sites": 122,
     "parses": 49,
-    "lives": 8,
+    "lives": 11,
     "flags": 0,
     "degraded": false,
     "outputs_kept": false
   },
   "spider": {
-    "source": "liu673cn box",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/liu673cn/box/main/fty.jar;md5;3d161697458ecbcd2651a749db761ba1",
+    "source": "TVboxorg official",
+    "url": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
     "format": "jar",
     "candidates": 3
   },
   "failed_samples": [
     {
-      "name": "量子┃采集",
-      "api": "https://cj.lziapi.com/api.php/provide/vod/at/xml/",
-      "source": "gao 0821",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-      "name": "非凡┃采集",
-      "api": "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/",
-      "source": "gao 0821",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
       "name": "海外看┃采集",
       "api": "https://haiwaikan.com/api.php/provide/vod",
       "source": "gao 0821",
-      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
-    },
-    {
-      "name": "暴風┃采集",
-      "api": "https://bfzyapi.com/api.php/provide/vod",
-      "source": "gao 0821",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-      "name": "索尼┃采集",
-      "api": "https://suoniapi.com/api.php/provide/vod",
-      "source": "gao 0821",
-      "error": "URLError: <urlopen error timed out>"
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl…"
     },
     {
       "name": "快帆┃采集",
@@ -121,76 +97,10 @@
       "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
     },
     {
-      "name": "影视 • 星光4K[直连]",
-      "api": "https://xkykmovie.com/api/maccms",
-      "source": "qist jsm",
-      "error": "URLError: <urlopen error _ssl.c:993: The handshake operation timed out>"
-    },
-    {
-      "name": "影视 • 量子[直连]",
-      "api": "https://lzzyapi.com/api.php/provide/vod/?ac=list",
-      "source": "qist jsm",
-      "error": "TimeoutError: The read operation timed out"
-    },
-    {
-      "name": "影视 • 索尼[直连]",
-      "api": "https://suonizy.com/api.php/provide/vod/at/xml/",
-      "source": "qist jsm",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-      "name": "影视 • 极速[直连]",
-      "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
-      "source": "qist jsm",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-      "name": "影视 • 率率[直连]",
-      "api": "https://suonizy.com/api.php/provide/vod/?ac=list",
-      "source": "qist jsm",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-      "name": "影视 • 暴風[直连]",
-      "api": "https://apibfzy.com/api.php/provide/vod/",
-      "source": "qist jsm",
-      "error": "TimeoutError: The read operation timed out"
-    },
-    {
-      "name": "影视 • 魔都",
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
-      "source": "qist jsm",
-      "error": "TimeoutError: The read operation timed out"
-    },
-    {
-      "name": "🐉┃索尼┃高清·ok线路1",
-      "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
-      "source": "TVboxorg official",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-      "name": "🍀┃非凡┃资源·1号VIP源",
-      "api": "http://ffzy5.tv/api.php/provide/vod",
-      "source": "TVboxorg official",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
       "name": "👒┃小胡┃资源┃·ok线路1",
       "api": "http://c.小胡.icu/api.php/provide/vod/",
       "source": "TVboxorg official",
       "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "name": "🥗┃非凡┃资源·ok线路1",
-      "api": "http://ffzy1.tv/api.php/provide/vod/",
-      "source": "TVboxorg official",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-      "name": "🥑┃量子┃资源·ok线路1",
-      "api": "https://lzizy1.com/api.php/provide/vod/",
-      "source": "TVboxorg official",
-      "error": "URLError: <urlopen error timed out>"
     },
     {
       "name": "🦁┃四九┃资源·ok线路1",
@@ -220,19 +130,7 @@
       "name": "🛰️飞速┃采集·ok线路1",
       "api": "https://www.feisuzyapi.com/api.php/provide/vod/?ac=list",
       "source": "TVboxorg official",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-      "name": "🎏百度┃采集·ok线路1",
-      "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
-      "source": "TVboxorg official",
-      "error": "URLError: <urlopen error _ssl.c:993: The handshake operation timed out>"
-    },
-    {
-      "name": "🌪️暴风影音",
-      "api": "https://app.bfzyapi.com/api.php/provide/vod/",
-      "source": "liu673cn box",
-      "error": "URLError: <urlopen error timed out>"
+      "error": "响应不是影视接口"
     }
   ],
   "skipped_types": {
