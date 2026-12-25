@@ -1,0 +1,128 @@
+{
+  "output_dir": "dist",
+  "http": {
+    "timeout": 15,
+    "retries": 1,
+    "user_agent": "Mozilla/5.0 (Linux; Android 12) tvsrc/1.0",
+    "source_concurrency": 8,
+    "max_bytes": 31457280,
+    "mirrors_first": true,
+    "auto_mirrors": [
+      "https://cdn.jsdelivr.net/gh/{owner}/{repo}@{ref}/{path}",
+      "https://gh-proxy.com/https://raw.githubusercontent.com/{owner}/{repo}/{ref}/{path}"
+    ]
+  },
+  "live": {
+    "enabled": true,
+    "sources": [
+      {
+        "name": "iptv-org 中国",
+        "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
+        "format": "m3u"
+      },
+      {
+        "name": "iptv-org 中文",
+        "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
+        "format": "m3u"
+      },
+      {
+        "name": "vbskycn IPTV4",
+        "url": "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u",
+        "format": "auto"
+      },
+      {
+        "name": "YanG 综合",
+        "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
+        "format": "auto"
+      },
+      {
+        "name": "zbds IPTV4",
+        "url": "https://live.zbds.top/tv/iptv4.m3u",
+        "format": "auto",
+        "enabled": false
+      }
+    ],
+    "filters": {
+      "include": [],
+      "exclude": [
+        "^(支持作者|支持我们|关注我们|公众号|加群|交流群|公告|通知|广告|推广|福利|免责声明)"
+      ],
+      "group_include": [],
+      "group_exclude": []
+    },
+    "probe": {
+      "timeout": 8,
+      "concurrency": 48,
+      "max_per_channel": 5
+    },
+    "max_channels": 0,
+    "aliases": {},
+    "group_map": {},
+    "logo_template": "",
+    "x_tvg_url": ""
+  },
+  "vod": {
+    "enabled": true,
+    "sources": [
+      {
+        "name": "gao 0821",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json"
+      },
+      {
+        "name": "qist jsm",
+        "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json"
+      },
+      {
+        "name": "TVboxorg official",
+        "url": "https://raw.githubusercontent.com/TVboxorg/TVbox/main/dist/official.json"
+      },
+      {
+        "name": "liu673cn box",
+        "url": "https://raw.githubusercontent.com/liu673cn/box/main/m.json"
+      },
+      {
+        "name": "饭太硬",
+        "url": "https://qist.wyfc.qzz.io/fty.json"
+      },
+      {
+        "name": "王二小 (示例，默认关闭)",
+        "url": "https://9280.kstore.vip/newwex.json",
+        "enabled": false
+      }
+    ],
+    "include_spider_sites": true,
+    "spider_source": "",
+    "max_jar_candidates": 3,
+    "max_sites": 200,
+    "max_parses": 60,
+    "max_flags": 60,
+    "max_lives": 12,
+    "max_configs": 30,
+    "max_probe_sites": 400,
+    "max_sub_depth": 1,
+    "filters": {
+      "exclude": [
+        "(网盘|云盘|夸克|天翼|115|阿里云盘|百度网盘|迅雷|小雅|Alist|Emby|WebDAV|Plex|Jellyfin)",
+        "csp_.*(Pan|Quark|AList|AliYun|Uc|Baidu|Tianyi|115|Xiaoya)",
+        "(quark\\.cn|aliyundrive|cloud\\.189|115\\.com|pan\\.baidu)"
+      ]
+    },
+    "probe": {
+      "timeout": 8,
+      "concurrency": 16,
+      "queries": [
+        "ac=videolist&pg=1",
+        "ac=detail&pg=1"
+      ]
+    },
+    "self_live": {
+      "enabled": true,
+      "name": "tvsrc 直播聚合",
+      "url": "",
+      "type": 0,
+      "playerType": 2,
+      "epg": "",
+      "logo": ""
+    }
+  }
+}

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tvsrc"
+version = "1.0.0"
+description = "自动抓取、校验并聚合公开 IPTV 直播源与 TVBox 点播接口"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "tvsrc" }]
+dependencies = []
+
+[project.scripts]
+tvsrc = "tvsrc.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
