@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:14:12Z",
+  "generated_at": "2026-12-26T21:55:57Z",
   "version": "1.0.0",
   "kind": "vod",
   "sources": [
@@ -11,7 +11,7 @@
       "configs": 1,
       "sites": 86,
       "cms_candidates": 7,
-      "cms_valid": 4,
+      "cms_valid": 5,
       "errors": []
     },
     {
@@ -33,7 +33,7 @@
       "configs": 1,
       "sites": 160,
       "cms_candidates": 16,
-      "cms_valid": 9,
+      "cms_valid": 10,
       "errors": []
     },
     {
@@ -67,9 +67,9 @@
     "site_definitions": 683,
     "filtered_sites": 69,
     "cms_candidates": 40,
-    "cms_valid": 30,
-    "sites_written": 141,
-    "cms_sites": 30,
+    "cms_valid": 32,
+    "sites_written": 143,
+    "cms_sites": 32,
     "spider_sites": 111,
     "parses": 49,
     "lives": 11,
@@ -85,16 +85,10 @@
   },
   "failed_samples": [
     {
-      "name": "百度┃采集",
-      "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
-      "source": "gao 0821",
-      "error": "TimeoutError: The read operation timed out"
-    },
-    {
       "name": "海外看┃采集",
       "api": "https://haiwaikan.com/api.php/provide/vod",
       "source": "gao 0821",
-      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl…"
+      "error": "URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>"
     },
     {
       "name": "快帆┃采集",
@@ -137,12 +131,6 @@
       "api": "https://www.feisuzyapi.com/api.php/provide/vod/?ac=list",
       "source": "TVboxorg official",
       "error": "响应不是影视接口"
-    },
-    {
-      "name": "🎏百度┃采集·ok线路1",
-      "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
-      "source": "TVboxorg official",
-      "error": "TimeoutError: The read operation timed out"
     }
   ],
   "skipped_types": {
