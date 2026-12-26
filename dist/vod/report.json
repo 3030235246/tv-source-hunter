@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:46:26Z",
+  "generated_at": "2026-12-26T05:59:38Z",
   "version": "1.0.0",
   "kind": "vod",
   "sources": [
@@ -68,18 +68,18 @@
     "filtered_sites": 69,
     "cms_candidates": 40,
     "cms_valid": 32,
-    "sites_written": 143,
+    "sites_written": 154,
     "cms_sites": 32,
-    "spider_sites": 111,
+    "spider_sites": 122,
     "parses": 49,
     "lives": 11,
-    "flags": 60,
+    "flags": 0,
     "degraded": false,
     "outputs_kept": false
   },
   "spider": {
-    "source": "qist jsm",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;0bee965f16e9128829fab50d6fa1d873",
+    "source": "TVboxorg official",
+    "url": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
     "format": "jar",
     "candidates": 3
   },
