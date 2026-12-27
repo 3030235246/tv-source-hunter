@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:26:19Z",
+  "generated_at": "2026-12-27T22:21:53Z",
   "version": "1.0.0",
   "kind": "vod",
   "sources": [
@@ -11,7 +11,7 @@
       "configs": 1,
       "sites": 86,
       "cms_candidates": 7,
-      "cms_valid": 4,
+      "cms_valid": 5,
       "errors": []
     },
     {
@@ -20,7 +20,7 @@
       "ok": true,
       "error": "",
       "configs": 1,
-      "sites": 154,
+      "sites": 153,
       "cms_candidates": 16,
       "cms_valid": 16,
       "errors": []
@@ -33,7 +33,7 @@
       "configs": 1,
       "sites": 160,
       "cms_candidates": 15,
-      "cms_valid": 8,
+      "cms_valid": 9,
       "errors": []
     },
     {
@@ -64,32 +64,26 @@
     "sources_ok": 5,
     "sources_failed": 0,
     "configs": 5,
-    "site_definitions": 683,
+    "site_definitions": 682,
     "filtered_sites": 67,
     "cms_candidates": 39,
-    "cms_valid": 29,
-    "sites_written": 198,
-    "cms_sites": 29,
-    "spider_sites": 169,
+    "cms_valid": 31,
+    "sites_written": 141,
+    "cms_sites": 31,
+    "spider_sites": 110,
     "parses": 60,
     "lives": 11,
-    "flags": 0,
+    "flags": 60,
     "degraded": false,
     "outputs_kept": false
   },
   "spider": {
-    "source": "liu673cn box",
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/liu673cn/box/main/fty.jar;md5;3d161697458ecbcd2651a749db761ba1",
+    "source": "qist jsm",
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;ac635ea1564b1ca2d5ab6b65b0c4c3b9",
     "format": "jar",
     "candidates": 3
   },
   "failed_samples": [
-    {
-      "name": "百度┃采集",
-      "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
-      "source": "gao 0821",
-      "error": "TimeoutError: The read operation timed out"
-    },
     {
       "name": "海外看┃采集",
       "api": "https://haiwaikan.com/api.php/provide/vod",
@@ -137,12 +131,6 @@
       "api": "https://www.feisuzyapi.com/api.php/provide/vod/?ac=list",
       "source": "TVboxorg official",
       "error": "响应不是影视接口"
-    },
-    {
-      "name": "🎏百度┃采集·ok线路1",
-      "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
-      "source": "TVboxorg official",
-      "error": "TimeoutError: The read operation timed out"
     }
   ],
   "skipped_types": {
