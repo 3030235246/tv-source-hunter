@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T05:52:57Z",
+  "generated_at": "2026-12-27T13:26:19Z",
   "version": "1.0.0",
   "kind": "vod",
   "sources": [
@@ -11,7 +11,7 @@
       "configs": 1,
       "sites": 86,
       "cms_candidates": 7,
-      "cms_valid": 5,
+      "cms_valid": 4,
       "errors": []
     },
     {
@@ -22,7 +22,7 @@
       "configs": 1,
       "sites": 154,
       "cms_candidates": 16,
-      "cms_valid": 15,
+      "cms_valid": 16,
       "errors": []
     },
     {
@@ -32,8 +32,8 @@
       "error": "",
       "configs": 1,
       "sites": 160,
-      "cms_candidates": 16,
-      "cms_valid": 9,
+      "cms_candidates": 15,
+      "cms_valid": 8,
       "errors": []
     },
     {
@@ -66,11 +66,11 @@
     "configs": 5,
     "site_definitions": 683,
     "filtered_sites": 67,
-    "cms_candidates": 40,
-    "cms_valid": 30,
+    "cms_candidates": 39,
+    "cms_valid": 29,
     "sites_written": 198,
-    "cms_sites": 30,
-    "spider_sites": 168,
+    "cms_sites": 29,
+    "spider_sites": 169,
     "parses": 60,
     "lives": 11,
     "flags": 0,
@@ -85,6 +85,12 @@
   },
   "failed_samples": [
     {
+      "name": "百度┃采集",
+      "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
+      "source": "gao 0821",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
       "name": "海外看┃采集",
       "api": "https://haiwaikan.com/api.php/provide/vod",
       "source": "gao 0821",
@@ -95,12 +101,6 @@
       "api": "https://api.kuaifan.tv/api.php/provide/vod",
       "source": "gao 0821",
       "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "name": "影视 • 360",
-      "api": "https://360zy.com/api.php/provide/vod/",
-      "source": "qist jsm",
-      "error": "TimeoutError: The read operation timed out"
     },
     {
       "name": "👒┃小胡┃资源┃·ok线路1",
@@ -130,7 +130,7 @@
       "name": "🎹┃MTV┃合集·ok线路1",
       "api": "https://mv.wogg.link/mv/vod",
       "source": "TVboxorg official",
-      "error": "响应不是影视接口"
+      "error": "HTTP 401"
     },
     {
       "name": "🛰️飞速┃采集·ok线路1",
@@ -139,8 +139,8 @@
       "error": "响应不是影视接口"
     },
     {
-      "name": "🦚360┃采集·荐片",
-      "api": "https://360zy.com/api.php/provide/vod?",
+      "name": "🎏百度┃采集·ok线路1",
+      "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
       "source": "TVboxorg official",
       "error": "TimeoutError: The read operation timed out"
     }
