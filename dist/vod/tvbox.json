@@ -429,6 +429,16 @@
       "changeable": 1
     },
     {
+      "key": "zy360",
+      "name": "影视 • 360",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
       "key": "zuidazy",
       "name": "影视 • 最大",
       "type": 1,
@@ -2445,17 +2455,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://cdn.jsdelivr.net/gh/liu673cn/box@main/libs/js/a8音乐.js"
-    },
-    {
-      "key": "csp_短剧",
-      "name": "🎧刷刷｜短剧",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 1,
-      "jar": "https://cdn.jsdelivr.net/gh/liu673cn/box@main/libs/jar/HCCX.jar",
-      "ext": "https://cdn.jsdelivr.net/gh/liu673cn/box@main/libs/hccx/短剧网.json"
     }
   ],
   "lives": [
