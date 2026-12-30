@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:38:01Z",
+  "generated_at": "2026-12-30T23:49:48Z",
   "version": "1.0.0",
   "kind": "vod",
   "sources": [
@@ -22,7 +22,7 @@
       "configs": 1,
       "sites": 153,
       "cms_candidates": 16,
-      "cms_valid": 16,
+      "cms_valid": 15,
       "errors": []
     },
     {
@@ -44,7 +44,7 @@
       "configs": 1,
       "sites": 234,
       "cms_candidates": 13,
-      "cms_valid": 7,
+      "cms_valid": 6,
       "errors": []
     },
     {
@@ -67,10 +67,10 @@
     "site_definitions": 682,
     "filtered_sites": 72,
     "cms_candidates": 37,
-    "cms_valid": 29,
+    "cms_valid": 27,
     "sites_written": 198,
-    "cms_sites": 29,
-    "spider_sites": 169,
+    "cms_sites": 27,
+    "spider_sites": 171,
     "parses": 60,
     "lives": 11,
     "flags": 0,
@@ -97,10 +97,22 @@
       "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
     },
     {
+      "name": "影视 • 非凡[直连]",
+      "api": "http://ffzy.tv/api.php/provide/vod/",
+      "source": "qist jsm",
+      "error": "HTTP 403"
+    },
+    {
       "name": "👒┃小胡┃资源┃",
       "api": "http://c.小胡.icu/api.php/provide/vod/",
       "source": "liu673cn box",
       "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "name": "🥗┃非凡┃资源",
+      "api": "http://ffzy1.tv/api.php/provide/vod/",
+      "source": "liu673cn box",
+      "error": "HTTP 403"
     },
     {
       "name": "🦁┃四九┃资源",
