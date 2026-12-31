@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:31:35Z",
+  "generated_at": "2026-12-31T19:56:09Z",
   "version": "1.0.0",
   "kind": "vod",
   "sources": [
@@ -20,7 +20,7 @@
       "ok": true,
       "error": "",
       "configs": 1,
-      "sites": 153,
+      "sites": 158,
       "cms_candidates": 16,
       "cms_valid": 16,
       "errors": []
@@ -64,7 +64,7 @@
     "sources_ok": 5,
     "sources_failed": 0,
     "configs": 5,
-    "site_definitions": 682,
+    "site_definitions": 687,
     "filtered_sites": 72,
     "cms_candidates": 37,
     "cms_valid": 29,
@@ -130,7 +130,7 @@
       "name": "🎶明星┃MV",
       "api": "https://mv.wogg.link/mv/vod",
       "source": "liu673cn box",
-      "error": "HTTP 401"
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>"
     }
   ],
   "skipped_types": {
