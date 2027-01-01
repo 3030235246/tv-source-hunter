@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:01:29Z",
+  "generated_at": "2027-01-01T19:56:37Z",
   "version": "1.0.0",
   "kind": "vod",
   "sources": [
@@ -20,7 +20,7 @@
       "ok": true,
       "error": "",
       "configs": 1,
-      "sites": 158,
+      "sites": 153,
       "cms_candidates": 16,
       "cms_valid": 16,
       "errors": []
@@ -64,7 +64,7 @@
     "sources_ok": 5,
     "sources_failed": 0,
     "configs": 5,
-    "site_definitions": 687,
+    "site_definitions": 682,
     "filtered_sites": 72,
     "cms_candidates": 37,
     "cms_valid": 29,

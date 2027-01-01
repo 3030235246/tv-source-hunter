@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:00:04Z",
+  "generated_at": "2027-01-01T19:55:15Z",
   "version": "1.0.0",
   "kind": "live",
   "sources": [
@@ -8,43 +8,43 @@
       "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
       "ok": true,
       "error": "",
-      "elapsed_ms": 74,
+      "elapsed_ms": 112,
       "used_mirror": false,
       "entries": 167,
       "duplicates": 0,
       "filtered": 0,
-      "reachable": 70
+      "reachable": 71
     },
     {
       "name": "iptv-org 中文",
       "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
       "ok": true,
       "error": "",
-      "elapsed_ms": 111,
+      "elapsed_ms": 110,
       "used_mirror": false,
       "entries": 253,
       "duplicates": 160,
       "filtered": 0,
-      "reachable": 40
+      "reachable": 42
     },
     {
       "name": "vbskycn IPTV4",
       "url": "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u",
       "ok": true,
       "error": "",
-      "elapsed_ms": 113,
+      "elapsed_ms": 42,
       "used_mirror": true,
-      "entries": 304,
+      "entries": 300,
       "duplicates": 2,
       "filtered": 1,
-      "reachable": 267
+      "reachable": 273
     },
     {
       "name": "YanG 综合",
       "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
       "ok": true,
       "error": "",
-      "elapsed_ms": 69,
+      "elapsed_ms": 46,
       "used_mirror": true,
       "entries": 123,
       "duplicates": 0,
@@ -56,11 +56,11 @@
     "sources_total": 4,
     "sources_ok": 4,
     "sources_failed": 0,
-    "entries": 847,
-    "unique_streams": 684,
-    "reachable_streams": 377,
-    "channels": 368,
-    "streams_written": 377,
+    "entries": 843,
+    "unique_streams": 680,
+    "reachable_streams": 386,
+    "channels": 379,
+    "streams_written": 386,
     "degraded": false,
     "outputs_kept": false
   },
@@ -69,7 +69,7 @@
       "name": "CCTV-1",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 1000,
+      "best_latency_ms": 201,
       "sources": [
         "iptv-org 中国"
       ]
@@ -78,7 +78,7 @@
       "name": "CCTV-2",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 1002,
+      "best_latency_ms": 199,
       "sources": [
         "iptv-org 中国"
       ]
@@ -86,18 +86,17 @@
     {
       "name": "CCTV-3",
       "group": "央视频道",
-      "streams": 2,
-      "best_latency_ms": 1022,
+      "streams": 1,
+      "best_latency_ms": 203,
       "sources": [
-        "iptv-org 中国",
-        "vbskycn IPTV4"
+        "iptv-org 中国"
       ]
     },
     {
       "name": "CCTV-4",
       "group": "央视频道",
       "streams": 3,
-      "best_latency_ms": 1006,
+      "best_latency_ms": 201,
       "sources": [
         "iptv-org 中文"
       ]
@@ -105,18 +104,17 @@
     {
       "name": "CCTV-5+",
       "group": "央视频道",
-      "streams": 2,
-      "best_latency_ms": 767,
+      "streams": 1,
+      "best_latency_ms": 918,
       "sources": [
-        "iptv-org 中国",
-        "vbskycn IPTV4"
+        "iptv-org 中国"
       ]
     },
     {
       "name": "CCTV-6",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 67,
+      "best_latency_ms": 201,
       "sources": [
         "iptv-org 中国"
       ]
@@ -125,7 +123,7 @@
       "name": "CCTV-7",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 74,
+      "best_latency_ms": 197,
       "sources": [
         "iptv-org 中国"
       ]
@@ -134,7 +132,7 @@
       "name": "CCTV-8",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 1052,
+      "best_latency_ms": 203,
       "sources": [
         "iptv-org 中国"
       ]
@@ -143,7 +141,7 @@
       "name": "CCTV-9",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 52,
+      "best_latency_ms": 19,
       "sources": [
         "iptv-org 中国"
       ]
@@ -152,7 +150,7 @@
       "name": "CCTV-10",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 1023,
+      "best_latency_ms": 204,
       "sources": [
         "iptv-org 中国"
       ]
@@ -161,7 +159,7 @@
       "name": "CCTV-11",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 1007,
+      "best_latency_ms": 202,
       "sources": [
         "iptv-org 中国"
       ]
@@ -170,7 +168,7 @@
       "name": "CCTV-12",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 1022,
+      "best_latency_ms": 196,
       "sources": [
         "iptv-org 中国"
       ]
@@ -179,7 +177,7 @@
       "name": "CCTV-13",
       "group": "央视频道",
       "streams": 2,
-      "best_latency_ms": 663,
+      "best_latency_ms": 336,
       "sources": [
         "iptv-org 中国",
         "vbskycn IPTV4"
@@ -189,7 +187,7 @@
       "name": "CCTV-14",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 983,
+      "best_latency_ms": 206,
       "sources": [
         "iptv-org 中国"
       ]
@@ -198,7 +196,7 @@
       "name": "CCTV-15",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 1016,
+      "best_latency_ms": 198,
       "sources": [
         "iptv-org 中国"
       ]
@@ -207,16 +205,25 @@
       "name": "CCTV-17",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 995,
+      "best_latency_ms": 203,
       "sources": [
         "iptv-org 中国"
+      ]
+    },
+    {
+      "name": "CCTV-4K",
+      "group": "央视频道",
+      "streams": 1,
+      "best_latency_ms": 543,
+      "sources": [
+        "vbskycn IPTV4"
       ]
     },
     {
       "name": "CCTV-8K",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 70,
+      "best_latency_ms": 201,
       "sources": [
         "iptv-org 中国"
       ]
@@ -225,7 +232,7 @@
       "name": "CGTN",
       "group": "央视频道",
       "streams": 2,
-      "best_latency_ms": 274,
+      "best_latency_ms": 200,
       "sources": [
         "iptv-org 中文",
         "vbskycn IPTV4"
@@ -235,7 +242,7 @@
       "name": "CGTN纪录",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 83,
+      "best_latency_ms": 75,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -244,7 +251,7 @@
       "name": "CGTN法语",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 174,
+      "best_latency_ms": 243,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -253,7 +260,7 @@
       "name": "CCTV+ 1 600p Not 24/7",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 524,
+      "best_latency_ms": 861,
       "sources": [
         "iptv-org 中国"
       ]
@@ -262,7 +269,7 @@
       "name": "CCTV+ 2 600p Not 24/7",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 546,
+      "best_latency_ms": 878,
       "sources": [
         "iptv-org 中国"
       ]
@@ -271,7 +278,7 @@
       "name": "CCTV-Billiards",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 592,
+      "best_latency_ms": 131,
       "sources": [
         "iptv-org 中国"
       ]
@@ -280,7 +287,7 @@
       "name": "CCTV-Culture of Quality",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 598,
+      "best_latency_ms": 118,
       "sources": [
         "iptv-org 中国"
       ]
@@ -289,7 +296,7 @@
       "name": "CCTV-Golf & Tennis",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 607,
+      "best_latency_ms": 122,
       "sources": [
         "iptv-org 中国"
       ]
@@ -298,7 +305,7 @@
       "name": "CCTV-Health",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 604,
+      "best_latency_ms": 116,
       "sources": [
         "iptv-org 中国"
       ]
@@ -307,7 +314,7 @@
       "name": "CCTV-Nostalgia Theater",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 591,
+      "best_latency_ms": 123,
       "sources": [
         "iptv-org 中国"
       ]
@@ -316,7 +323,7 @@
       "name": "CCTV-Storm Football",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 609,
+      "best_latency_ms": 115,
       "sources": [
         "iptv-org 中国"
       ]
@@ -325,7 +332,7 @@
       "name": "CCTV-Storm Music",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 126,
+      "best_latency_ms": 122,
       "sources": [
         "iptv-org 中国"
       ]
@@ -334,7 +341,7 @@
       "name": "CCTV-Storm Theater",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 117,
+      "best_latency_ms": 116,
       "sources": [
         "iptv-org 中国"
       ]
@@ -343,7 +350,7 @@
       "name": "CCTV-The First Theater",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 601,
+      "best_latency_ms": 116,
       "sources": [
         "iptv-org 中国"
       ]
@@ -352,7 +359,7 @@
       "name": "CCTV-Weapon & Technology",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 596,
+      "best_latency_ms": 126,
       "sources": [
         "iptv-org 中国"
       ]
@@ -361,7 +368,7 @@
       "name": "CCTV-Women's Fashion",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 606,
+      "best_latency_ms": 119,
       "sources": [
         "iptv-org 中国"
       ]
@@ -370,7 +377,7 @@
       "name": "CCTV-World Geography",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 596,
+      "best_latency_ms": 118,
       "sources": [
         "iptv-org 中国"
       ]
@@ -379,7 +386,7 @@
       "name": "CGTN Global Biz",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 307,
+      "best_latency_ms": 327,
       "sources": [
         "iptv-org 中文"
       ]
@@ -388,7 +395,7 @@
       "name": "CGTN西语",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 71,
+      "best_latency_ms": 89,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -397,7 +404,7 @@
       "name": "CGTN阿语",
       "group": "央视频道",
       "streams": 1,
-      "best_latency_ms": 72,
+      "best_latency_ms": 77,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -406,16 +413,7 @@
       "name": "东方卫视",
       "group": "卫视频道",
       "streams": 2,
-      "best_latency_ms": 936,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "山西卫视",
-      "group": "卫视频道",
-      "streams": 1,
-      "best_latency_ms": 807,
+      "best_latency_ms": 675,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -424,7 +422,7 @@
       "name": "内蒙古卫视",
       "group": "卫视频道",
       "streams": 1,
-      "best_latency_ms": 895,
+      "best_latency_ms": 712,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -433,7 +431,7 @@
       "name": "浙江卫视",
       "group": "卫视频道",
       "streams": 1,
-      "best_latency_ms": 629,
+      "best_latency_ms": 349,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -442,16 +440,7 @@
       "name": "东南卫视",
       "group": "卫视频道",
       "streams": 1,
-      "best_latency_ms": 3231,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "江西卫视",
-      "group": "卫视频道",
-      "streams": 1,
-      "best_latency_ms": 1107,
+      "best_latency_ms": 965,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -460,7 +449,7 @@
       "name": "湖南卫视",
       "group": "卫视频道",
       "streams": 1,
-      "best_latency_ms": 1229,
+      "best_latency_ms": 806,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -469,25 +458,7 @@
       "name": "广东卫视",
       "group": "卫视频道",
       "streams": 1,
-      "best_latency_ms": 439,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "西藏卫视",
-      "group": "卫视频道",
-      "streams": 1,
-      "best_latency_ms": 1014,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "甘肃卫视",
-      "group": "卫视频道",
-      "streams": 1,
-      "best_latency_ms": 459,
+      "best_latency_ms": 205,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -496,7 +467,7 @@
       "name": "新疆卫视",
       "group": "卫视频道",
       "streams": 1,
-      "best_latency_ms": 585,
+      "best_latency_ms": 502,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -505,7 +476,7 @@
       "name": "延边卫视",
       "group": "卫视频道",
       "streams": 1,
-      "best_latency_ms": 3001,
+      "best_latency_ms": 1912,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -514,7 +485,7 @@
       "name": "人间卫视",
       "group": "卫视频道",
       "streams": 1,
-      "best_latency_ms": 684,
+      "best_latency_ms": 582,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -523,7 +494,7 @@
       "name": "苏州",
       "group": "卫视频道",
       "streams": 1,
-      "best_latency_ms": 3036,
+      "best_latency_ms": 1344,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -532,7 +503,7 @@
       "name": "七台河新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 2248,
+      "best_latency_ms": 1617,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -541,7 +512,7 @@
       "name": "万荣综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 589,
+      "best_latency_ms": 519,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -550,7 +521,7 @@
       "name": "上虞文化影院",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1912,
+      "best_latency_ms": 3174,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -559,7 +530,7 @@
       "name": "上虞新商都",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1922,
+      "best_latency_ms": 3211,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -568,7 +539,7 @@
       "name": "上虞新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1102,
+      "best_latency_ms": 3123,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -577,7 +548,7 @@
       "name": "东莞新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1049,
+      "best_latency_ms": 722,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -586,7 +557,7 @@
       "name": "中国蓝新闻",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 617,
+      "best_latency_ms": 519,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -595,7 +566,7 @@
       "name": "乐至综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 409,
+      "best_latency_ms": 348,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -604,7 +575,7 @@
       "name": "九台综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1347,
+      "best_latency_ms": 895,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -613,7 +584,7 @@
       "name": "云和新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1901,
+      "best_latency_ms": 2910,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -622,7 +593,7 @@
       "name": "云霄综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1150,
+      "best_latency_ms": 553,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -631,7 +602,7 @@
       "name": "井研综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 2203,
+      "best_latency_ms": 1695,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -640,7 +611,7 @@
       "name": "亳州农村",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1798,
+      "best_latency_ms": 1335,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -649,7 +620,16 @@
       "name": "任丘综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1456,
+      "best_latency_ms": 1141,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "余姚姚江文化",
+      "group": "地方频道",
+      "streams": 1,
+      "best_latency_ms": 2955,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -658,7 +638,16 @@
       "name": "余姚新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 710,
+      "best_latency_ms": 2774,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "余姚综合",
+      "group": "地方频道",
+      "streams": 1,
+      "best_latency_ms": 2691,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -667,7 +656,7 @@
       "name": "余杭未来E",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 669,
+      "best_latency_ms": 2823,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -676,7 +665,7 @@
       "name": "余杭综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 627,
+      "best_latency_ms": 2698,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -685,7 +674,7 @@
       "name": "兰溪新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 665,
+      "best_latency_ms": 2544,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -694,7 +683,7 @@
       "name": "兴隆综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1247,
+      "best_latency_ms": 822,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -703,7 +692,7 @@
       "name": "兵团五师双河新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 5990,
+      "best_latency_ms": 1338,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -712,7 +701,7 @@
       "name": "南京教科",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1244,
+      "best_latency_ms": 865,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -721,7 +710,7 @@
       "name": "南京新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1171,
+      "best_latency_ms": 757,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -729,8 +718,8 @@
     {
       "name": "南国都市",
       "group": "地方频道",
-      "streams": 2,
-      "best_latency_ms": 580,
+      "streams": 1,
+      "best_latency_ms": 1228,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -739,7 +728,7 @@
       "name": "南宁都市生活",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 861,
+      "best_latency_ms": 1022,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -748,7 +737,7 @@
       "name": "古县综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1838,
+      "best_latency_ms": 842,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -757,7 +746,7 @@
       "name": "句容党建",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 2814,
+      "best_latency_ms": 972,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -766,7 +755,7 @@
       "name": "句容影院",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1581,
+      "best_latency_ms": 791,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -775,7 +764,7 @@
       "name": "句容生活",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1589,
+      "best_latency_ms": 837,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -784,7 +773,7 @@
       "name": "名山综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 5336,
+      "best_latency_ms": 1624,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -793,7 +782,7 @@
       "name": "嘉兴新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 538,
+      "best_latency_ms": 383,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -802,7 +791,7 @@
       "name": "嘉峪关综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 579,
+      "best_latency_ms": 569,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -811,7 +800,7 @@
       "name": "固镇新闻",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1299,
+      "best_latency_ms": 531,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -820,7 +809,7 @@
       "name": "天祝综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 736,
+      "best_latency_ms": 546,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -829,7 +818,7 @@
       "name": "太谷新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1049,
+      "best_latency_ms": 1338,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -838,7 +827,7 @@
       "name": "嵊州新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 527,
+      "best_latency_ms": 1119,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -847,7 +836,7 @@
       "name": "嵊泗综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1916,
+      "best_latency_ms": 1112,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -856,7 +845,7 @@
       "name": "平泉综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 620,
+      "best_latency_ms": 559,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -865,7 +854,7 @@
       "name": "平湖新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 987,
+      "best_latency_ms": 931,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -874,7 +863,7 @@
       "name": "平湖民生休闲",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 953,
+      "best_latency_ms": 803,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -883,7 +872,7 @@
       "name": "广安公共",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1322,
+      "best_latency_ms": 812,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -892,7 +881,7 @@
       "name": "广州新闻",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 982,
+      "best_latency_ms": 463,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -901,7 +890,7 @@
       "name": "广德生活",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 8427,
+      "best_latency_ms": 1229,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -910,7 +899,7 @@
       "name": "广西国际",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 942,
+      "best_latency_ms": 639,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -919,7 +908,7 @@
       "name": "庆元新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1467,
+      "best_latency_ms": 633,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -928,7 +917,7 @@
       "name": "庆元综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1727,
+      "best_latency_ms": 592,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -937,7 +926,7 @@
       "name": "延边2",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1370,
+      "best_latency_ms": 741,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -946,7 +935,7 @@
       "name": "开化国家公园",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 604,
+      "best_latency_ms": 406,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -955,7 +944,7 @@
       "name": "开化新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1368,
+      "best_latency_ms": 420,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -964,7 +953,7 @@
       "name": "张掖新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 608,
+      "best_latency_ms": 903,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -973,16 +962,7 @@
       "name": "德惠综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1272,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "怀仁综合",
-      "group": "地方频道",
-      "streams": 1,
-      "best_latency_ms": 1534,
+      "best_latency_ms": 1211,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -991,7 +971,7 @@
       "name": "文成新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 473,
+      "best_latency_ms": 3314,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1000,7 +980,7 @@
       "name": "文成综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 469,
+      "best_latency_ms": 3334,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1009,7 +989,7 @@
       "name": "新昌新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 8030,
+      "best_latency_ms": 3522,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1018,7 +998,7 @@
       "name": "新昌生活",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1375,
+      "best_latency_ms": 3330,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1027,7 +1007,7 @@
       "name": "新沂新闻",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 695,
+      "best_latency_ms": 640,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1036,7 +1016,7 @@
       "name": "新沂生活",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1630,
+      "best_latency_ms": 643,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1045,7 +1025,7 @@
       "name": "新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 10054,
+      "best_latency_ms": 1209,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1054,7 +1034,16 @@
       "name": "昌黎综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 693,
+      "best_latency_ms": 563,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "普陀电视台",
+      "group": "地方频道",
+      "streams": 1,
+      "best_latency_ms": 3231,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1063,7 +1052,7 @@
       "name": "来宾综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 930,
+      "best_latency_ms": 851,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1072,7 +1061,7 @@
       "name": "松潘新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 2169,
+      "best_latency_ms": 568,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1081,7 +1070,16 @@
       "name": "松阳综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 874,
+      "best_latency_ms": 3261,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "梨园",
+      "group": "地方频道",
+      "streams": 1,
+      "best_latency_ms": 1170,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1090,7 +1088,25 @@
       "name": "武义新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 809,
+      "best_latency_ms": 3211,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "武进新闻",
+      "group": "地方频道",
+      "streams": 1,
+      "best_latency_ms": 1074,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "武进生活",
+      "group": "地方频道",
+      "streams": 1,
+      "best_latency_ms": 1463,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1099,7 +1115,7 @@
       "name": "永嘉新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 768,
+      "best_latency_ms": 3167,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1108,7 +1124,7 @@
       "name": "江夏新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 704,
+      "best_latency_ms": 444,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1117,7 +1133,7 @@
       "name": "汪清综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 2900,
+      "best_latency_ms": 594,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1126,7 +1142,7 @@
       "name": "汶川新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1290,
+      "best_latency_ms": 1185,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1135,16 +1151,7 @@
       "name": "汾西综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1255,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "沐川综合",
-      "group": "地方频道",
-      "streams": 1,
-      "best_latency_ms": 1189,
+      "best_latency_ms": 1320,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1153,7 +1160,7 @@
       "name": "河北农民",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 552,
+      "best_latency_ms": 544,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1162,7 +1169,7 @@
       "name": "洞头综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1202,
+      "best_latency_ms": 3015,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1171,7 +1178,7 @@
       "name": "津南一套",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1506,
+      "best_latency_ms": 3421,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1180,7 +1187,7 @@
       "name": "浙江休闲台",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 452,
+      "best_latency_ms": 382,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1189,7 +1196,7 @@
       "name": "浙江公共新闻",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 643,
+      "best_latency_ms": 533,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1198,7 +1205,7 @@
       "name": "浙江国际",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 630,
+      "best_latency_ms": 613,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1207,7 +1214,7 @@
       "name": "浙江教科",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 424,
+      "best_latency_ms": 532,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1216,7 +1223,7 @@
       "name": "浙江教育",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 853,
+      "best_latency_ms": 536,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1225,7 +1232,7 @@
       "name": "浙江数码时代",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 782,
+      "best_latency_ms": 478,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1234,7 +1241,7 @@
       "name": "浙江新闻",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 785,
+      "best_latency_ms": 527,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1243,7 +1250,7 @@
       "name": "浙江民生",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 743,
+      "best_latency_ms": 529,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1252,7 +1259,16 @@
       "name": "浙江民生休闲",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 956,
+      "best_latency_ms": 617,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "浙江留学",
+      "group": "地方频道",
+      "streams": 1,
+      "best_latency_ms": 810,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1261,7 +1277,7 @@
       "name": "浙江经济",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 694,
+      "best_latency_ms": 395,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1270,7 +1286,7 @@
       "name": "浙江经济生活",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 706,
+      "best_latency_ms": 390,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1279,7 +1295,7 @@
       "name": "浙江经视",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 848,
+      "best_latency_ms": 399,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1288,7 +1304,7 @@
       "name": "浙江遂昌",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 665,
+      "best_latency_ms": 2544,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1297,7 +1313,7 @@
       "name": "浙江钱江",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 825,
+      "best_latency_ms": 2518,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1306,7 +1322,7 @@
       "name": "浙江钱江都市",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 654,
+      "best_latency_ms": 740,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1315,7 +1331,7 @@
       "name": "浙江钱江频道",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 479,
+      "best_latency_ms": 563,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1324,7 +1340,7 @@
       "name": "海宁新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 3764,
+      "best_latency_ms": 1411,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1333,7 +1349,7 @@
       "name": "清河经济综艺",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 619,
+      "best_latency_ms": 494,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1342,7 +1358,7 @@
       "name": "滦平新闻",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1461,
+      "best_latency_ms": 2078,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1351,7 +1367,7 @@
       "name": "滨海新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1171,
+      "best_latency_ms": 935,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1360,7 +1376,7 @@
       "name": "璧山综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 750,
+      "best_latency_ms": 621,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1369,7 +1385,7 @@
       "name": "白银综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 591,
+      "best_latency_ms": 534,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1378,7 +1394,7 @@
       "name": "祁门综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1035,
+      "best_latency_ms": 535,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1387,7 +1403,7 @@
       "name": "福州生活",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 3060,
+      "best_latency_ms": 372,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1396,7 +1412,7 @@
       "name": "缙云新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1034,
+      "best_latency_ms": 2110,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1405,7 +1421,7 @@
       "name": "缙云综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 940,
+      "best_latency_ms": 2059,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1414,7 +1430,16 @@
       "name": "舒兰新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 921,
+      "best_latency_ms": 1412,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "苍南新闻综合",
+      "group": "地方频道",
+      "streams": 1,
+      "best_latency_ms": 2245,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1423,7 +1448,7 @@
       "name": "苏州文化生活",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 912,
+      "best_latency_ms": 815,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1432,7 +1457,7 @@
       "name": "苏州新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 587,
+      "best_latency_ms": 751,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1441,7 +1466,7 @@
       "name": "苏州生活资讯",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 711,
+      "best_latency_ms": 797,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1450,7 +1475,7 @@
       "name": "苏州社会经济",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 507,
+      "best_latency_ms": 812,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1459,7 +1484,7 @@
       "name": "荆门新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 517,
+      "best_latency_ms": 616,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1468,7 +1493,7 @@
       "name": "荥经综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1458,
+      "best_latency_ms": 1226,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1477,7 +1502,7 @@
       "name": "营山电视台",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 555,
+      "best_latency_ms": 385,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1486,7 +1511,7 @@
       "name": "萧山新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 2835,
+      "best_latency_ms": 1773,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1495,7 +1520,7 @@
       "name": "萧山生活",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 2631,
+      "best_latency_ms": 1513,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1504,7 +1529,7 @@
       "name": "萧山综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 2579,
+      "best_latency_ms": 1574,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1513,7 +1538,7 @@
       "name": "衢江新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 2543,
+      "best_latency_ms": 1331,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1522,7 +1547,7 @@
       "name": "西峰综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 2363,
+      "best_latency_ms": 982,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1531,7 +1556,7 @@
       "name": "诸暨新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 3975,
+      "best_latency_ms": 1117,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1540,7 +1565,7 @@
       "name": "象山新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 3527,
+      "best_latency_ms": 1080,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1549,7 +1574,7 @@
       "name": "象山综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 760,
+      "best_latency_ms": 925,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1558,7 +1583,7 @@
       "name": "辉南新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 928,
+      "best_latency_ms": 676,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1567,7 +1592,7 @@
       "name": "遂昌综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 2274,
+      "best_latency_ms": 946,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1576,7 +1601,7 @@
       "name": "邢台生活",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 628,
+      "best_latency_ms": 581,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1585,7 +1610,7 @@
       "name": "邢台综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 635,
+      "best_latency_ms": 550,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1594,7 +1619,7 @@
       "name": "邯郸公共频道",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 576,
+      "best_latency_ms": 502,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1603,7 +1628,7 @@
       "name": "邯郸新闻",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 575,
+      "best_latency_ms": 536,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1612,7 +1637,16 @@
       "name": "邯郸科技教育",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 630,
+      "best_latency_ms": 474,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "金川乡村",
+      "group": "地方频道",
+      "streams": 1,
+      "best_latency_ms": 495,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1621,7 +1655,7 @@
       "name": "金川新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 543,
+      "best_latency_ms": 408,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1630,7 +1664,7 @@
       "name": "铜梁综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 778,
+      "best_latency_ms": 570,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1639,7 +1673,7 @@
       "name": "镇江二套社会民生",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 747,
+      "best_latency_ms": 823,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1657,7 +1691,7 @@
       "name": "长子综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 1187,
+      "best_latency_ms": 864,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1666,7 +1700,7 @@
       "name": "长白山电视台",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 940,
+      "best_latency_ms": 477,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1675,7 +1709,7 @@
       "name": "雅安新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 2641,
+      "best_latency_ms": 1500,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1684,7 +1718,7 @@
       "name": "青川综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 497,
+      "best_latency_ms": 509,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1693,7 +1727,7 @@
       "name": "青田电视台",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 626,
+      "best_latency_ms": 2639,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1702,25 +1736,61 @@
       "name": "龙泉新闻综合",
       "group": "地方频道",
       "streams": 1,
-      "best_latency_ms": 2044,
+      "best_latency_ms": 2705,
       "sources": [
         "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "龙游新闻综合",
+      "group": "地方频道",
+      "streams": 1,
+      "best_latency_ms": 2629,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "龙游生活娱乐",
+      "group": "地方频道",
+      "streams": 1,
+      "best_latency_ms": 2612,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "Discovery Channel Southeast Asia",
+      "group": "港澳台",
+      "streams": 1,
+      "best_latency_ms": 467,
+      "sources": [
+        "iptv-org 中文"
       ]
     },
     {
       "name": "TVBS-Asia",
       "group": "港澳台",
       "streams": 1,
-      "best_latency_ms": 94,
+      "best_latency_ms": 23,
       "sources": [
         "iptv-org 中文"
+      ]
+    },
+    {
+      "name": "Harbin Movie Channel",
+      "group": "影视",
+      "streams": 1,
+      "best_latency_ms": 687,
+      "sources": [
+        "iptv-org 中国"
       ]
     },
     {
       "name": "Anshun Comprehensive News Channel",
       "group": "新闻",
       "streams": 1,
-      "best_latency_ms": 3789,
+      "best_latency_ms": 1127,
       "sources": [
         "iptv-org 中国"
       ]
@@ -1729,7 +1799,7 @@
       "name": "Berita RTM",
       "group": "新闻",
       "streams": 1,
-      "best_latency_ms": 421,
+      "best_latency_ms": 218,
       "sources": [
         "iptv-org 中文"
       ]
@@ -1738,7 +1808,7 @@
       "name": "Changsha News Channel",
       "group": "新闻",
       "streams": 1,
-      "best_latency_ms": 2507,
+      "best_latency_ms": 1129,
       "sources": [
         "iptv-org 中国"
       ]
@@ -1747,7 +1817,7 @@
       "name": "Chifeng Comprehensive News Chanel",
       "group": "新闻",
       "streams": 1,
-      "best_latency_ms": 2048,
+      "best_latency_ms": 1035,
       "sources": [
         "iptv-org 中国"
       ]
@@ -1756,7 +1826,7 @@
       "name": "Chuxiong News Channel Not 24/7",
       "group": "新闻",
       "streams": 1,
-      "best_latency_ms": 5067,
+      "best_latency_ms": 2031,
       "sources": [
         "iptv-org 中国"
       ]
@@ -1765,7 +1835,16 @@
       "name": "Dongguan Comprehensive News Channel",
       "group": "新闻",
       "streams": 1,
-      "best_latency_ms": 1605,
+      "best_latency_ms": 1351,
+      "sources": [
+        "iptv-org 中国"
+      ]
+    },
+    {
+      "name": "Harbin Comprehensive News Channel",
+      "group": "新闻",
+      "streams": 1,
+      "best_latency_ms": 694,
       "sources": [
         "iptv-org 中国"
       ]
@@ -1774,7 +1853,7 @@
       "name": "Hebi News Channel 480p Not 24/7",
       "group": "新闻",
       "streams": 1,
-      "best_latency_ms": 698,
+      "best_latency_ms": 542,
       "sources": [
         "iptv-org 中国"
       ]
@@ -1783,7 +1862,7 @@
       "name": "Jingmen Comprehensive News Channel",
       "group": "新闻",
       "streams": 1,
-      "best_latency_ms": 3042,
+      "best_latency_ms": 1304,
       "sources": [
         "iptv-org 中国"
       ]
@@ -1792,7 +1871,7 @@
       "name": "Lanzhou Comprehensive News Channel",
       "group": "新闻",
       "streams": 1,
-      "best_latency_ms": 2541,
+      "best_latency_ms": 1000,
       "sources": [
         "iptv-org 中国"
       ]
@@ -1801,7 +1880,7 @@
       "name": "TTV News Not 24/7",
       "group": "新闻",
       "streams": 1,
-      "best_latency_ms": 226,
+      "best_latency_ms": 120,
       "sources": [
         "iptv-org 中文"
       ]
@@ -1810,7 +1889,7 @@
       "name": "BRTV Kaku Childrens Channel",
       "group": "少儿",
       "streams": 1,
-      "best_latency_ms": 720,
+      "best_latency_ms": 672,
       "sources": [
         "iptv-org 中国"
       ]
@@ -1819,7 +1898,7 @@
       "name": "BabyFirst",
       "group": "少儿",
       "streams": 1,
-      "best_latency_ms": 165,
+      "best_latency_ms": 202,
       "sources": [
         "iptv-org 中文"
       ]
@@ -1828,7 +1907,7 @@
       "name": "Love Nature",
       "group": "纪录",
       "streams": 2,
-      "best_latency_ms": 988,
+      "best_latency_ms": 964,
       "sources": [
         "iptv-org 中文"
       ]
@@ -1837,7 +1916,7 @@
       "name": "China Travel",
       "group": "文化",
       "streams": 1,
-      "best_latency_ms": 214,
+      "best_latency_ms": 319,
       "sources": [
         "iptv-org 中文"
       ]
@@ -1846,7 +1925,7 @@
       "name": "China en Vivo",
       "group": "文化",
       "streams": 1,
-      "best_latency_ms": 108,
+      "best_latency_ms": 277,
       "sources": [
         "iptv-org 中文"
       ]
@@ -1855,7 +1934,7 @@
       "name": "Chine Merveille",
       "group": "文化",
       "streams": 1,
-      "best_latency_ms": 106,
+      "best_latency_ms": 216,
       "sources": [
         "iptv-org 中文"
       ]
@@ -1864,7 +1943,7 @@
       "name": "Close-Up China",
       "group": "文化",
       "streams": 1,
-      "best_latency_ms": 77,
+      "best_latency_ms": 200,
       "sources": [
         "iptv-org 中文"
       ]
@@ -1882,16 +1961,7 @@
       "name": "Lanzhou Culture & Tourism Channel",
       "group": "文化",
       "streams": 1,
-      "best_latency_ms": 2490,
-      "sources": [
-        "iptv-org 中国"
-      ]
-    },
-    {
-      "name": "CETV-3",
-      "group": "教育",
-      "streams": 1,
-      "best_latency_ms": 609,
+      "best_latency_ms": 850,
       "sources": [
         "iptv-org 中国"
       ]
@@ -1900,7 +1970,7 @@
       "name": "ViuTV",
       "group": "其他频道",
       "streams": 1,
-      "best_latency_ms": 223,
+      "best_latency_ms": 103,
       "sources": [
         "iptv-org 中文"
       ]
@@ -1909,7 +1979,7 @@
       "name": "Anhui TV",
       "group": "其他频道",
       "streams": 1,
-      "best_latency_ms": 680,
+      "best_latency_ms": 620,
       "sources": [
         "iptv-org 中国"
       ]
@@ -1918,7 +1988,7 @@
       "name": "Chaozhou Comprehensive Channel",
       "group": "其他频道",
       "streams": 1,
-      "best_latency_ms": 399,
+      "best_latency_ms": 342,
       "sources": [
         "iptv-org 中国"
       ]
@@ -1927,7 +1997,7 @@
       "name": "Hunan TV",
       "group": "其他频道",
       "streams": 1,
-      "best_latency_ms": 873,
+      "best_latency_ms": 1482,
       "sources": [
         "iptv-org 中国"
       ]
@@ -1936,16 +2006,25 @@
       "name": "Nei Monggol TV 960p",
       "group": "其他频道",
       "streams": 1,
-      "best_latency_ms": 1143,
+      "best_latency_ms": 1300,
       "sources": [
         "iptv-org 中国"
+      ]
+    },
+    {
+      "name": "RTHK TV 31 Geo-blocked",
+      "group": "其他频道",
+      "streams": 1,
+      "best_latency_ms": 443,
+      "sources": [
+        "iptv-org 中文"
       ]
     },
     {
       "name": "VoA TV China",
       "group": "其他频道",
       "streams": 1,
-      "best_latency_ms": 230,
+      "best_latency_ms": 529,
       "sources": [
         "iptv-org 中国"
       ]
@@ -1954,7 +2033,7 @@
       "name": "Xinjiang TV 8",
       "group": "其他频道",
       "streams": 1,
-      "best_latency_ms": 587,
+      "best_latency_ms": 486,
       "sources": [
         "iptv-org 中国"
       ]
@@ -1963,7 +2042,7 @@
       "name": "Xizang TV Chinese",
       "group": "其他频道",
       "streams": 1,
-      "best_latency_ms": 1312,
+      "best_latency_ms": 1120,
       "sources": [
         "iptv-org 中国"
       ]
@@ -1972,7 +2051,7 @@
       "name": "Xizang TV Tibetan",
       "group": "其他频道",
       "streams": 1,
-      "best_latency_ms": 2350,
+      "best_latency_ms": 1467,
       "sources": [
         "iptv-org 中国"
       ]
@@ -1981,7 +2060,7 @@
       "name": "Zhejiang International Channel",
       "group": "其他频道",
       "streams": 1,
-      "best_latency_ms": 1242,
+      "best_latency_ms": 997,
       "sources": [
         "iptv-org 中国"
       ]
@@ -1990,7 +2069,7 @@
       "name": "中华小当家",
       "group": "儿童频道",
       "streams": 1,
-      "best_latency_ms": 420,
+      "best_latency_ms": 534,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -1999,7 +2078,7 @@
       "name": "哆啦A梦",
       "group": "儿童频道",
       "streams": 1,
-      "best_latency_ms": 919,
+      "best_latency_ms": 944,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2008,7 +2087,7 @@
       "name": "喜羊羊与灰太狼",
       "group": "儿童频道",
       "streams": 1,
-      "best_latency_ms": 902,
+      "best_latency_ms": 973,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2017,7 +2096,7 @@
       "name": "浙江少儿",
       "group": "儿童频道",
       "streams": 1,
-      "best_latency_ms": 785,
+      "best_latency_ms": 483,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2026,7 +2105,7 @@
       "name": "海绵宝宝",
       "group": "儿童频道",
       "streams": 1,
-      "best_latency_ms": 1810,
+      "best_latency_ms": 1406,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2035,7 +2114,7 @@
       "name": "灌篮高手",
       "group": "儿童频道",
       "streams": 1,
-      "best_latency_ms": 874,
+      "best_latency_ms": 687,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2044,7 +2123,7 @@
       "name": "猫和老鼠",
       "group": "儿童频道",
       "streams": 1,
-      "best_latency_ms": 716,
+      "best_latency_ms": 845,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2053,7 +2132,7 @@
       "name": "福州少儿",
       "group": "儿童频道",
       "streams": 1,
-      "best_latency_ms": 1449,
+      "best_latency_ms": 528,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2062,7 +2141,7 @@
       "name": "韩国EBS少儿",
       "group": "儿童频道",
       "streams": 1,
-      "best_latency_ms": 1018,
+      "best_latency_ms": 976,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2071,7 +2150,7 @@
       "name": "Channel U",
       "group": "娱乐",
       "streams": 1,
-      "best_latency_ms": 64,
+      "best_latency_ms": 43,
       "sources": [
         "iptv-org 中文"
       ]
@@ -2080,7 +2159,7 @@
       "name": "Hunan Entertainment Channel",
       "group": "娱乐",
       "streams": 1,
-      "best_latency_ms": 67,
+      "best_latency_ms": 209,
       "sources": [
         "iptv-org 中国"
       ]
@@ -2089,7 +2168,7 @@
       "name": "KIX",
       "group": "娱乐",
       "streams": 1,
-      "best_latency_ms": 775,
+      "best_latency_ms": 664,
       "sources": [
         "iptv-org 中文"
       ]
@@ -2098,7 +2177,7 @@
       "name": "ABN China",
       "group": "宗教",
       "streams": 1,
-      "best_latency_ms": 145,
+      "best_latency_ms": 255,
       "sources": [
         "iptv-org 中国"
       ]
@@ -2107,7 +2186,7 @@
       "name": "Ando TV",
       "group": "宗教",
       "streams": 1,
-      "best_latency_ms": 1431,
+      "best_latency_ms": 1243,
       "sources": [
         "iptv-org 中国"
       ]
@@ -2116,7 +2195,7 @@
       "name": "Angel TV Chinese",
       "group": "宗教",
       "streams": 1,
-      "best_latency_ms": 640,
+      "best_latency_ms": 665,
       "sources": [
         "iptv-org 中国"
       ]
@@ -2125,7 +2204,7 @@
       "name": "Beautiful Life TV",
       "group": "宗教",
       "streams": 1,
-      "best_latency_ms": 736,
+      "best_latency_ms": 619,
       "sources": [
         "iptv-org 中文"
       ]
@@ -2134,7 +2213,7 @@
       "name": "CGNTV Chinese",
       "group": "宗教",
       "streams": 1,
-      "best_latency_ms": 122,
+      "best_latency_ms": 226,
       "sources": [
         "iptv-org 中文"
       ]
@@ -2143,7 +2222,7 @@
       "name": "DAAI TV",
       "group": "宗教",
       "streams": 1,
-      "best_latency_ms": 1503,
+      "best_latency_ms": 1446,
       "sources": [
         "iptv-org 中文"
       ]
@@ -2152,7 +2231,7 @@
       "name": "Good 2",
       "group": "宗教",
       "streams": 1,
-      "best_latency_ms": 593,
+      "best_latency_ms": 467,
       "sources": [
         "iptv-org 中文"
       ]
@@ -2161,7 +2240,7 @@
       "name": "Good TV Taiwan Not 24/7",
       "group": "宗教",
       "streams": 1,
-      "best_latency_ms": 565,
+      "best_latency_ms": 470,
       "sources": [
         "iptv-org 中文"
       ]
@@ -2170,7 +2249,7 @@
       "name": "Peace TV Chinese",
       "group": "宗教",
       "streams": 1,
-      "best_latency_ms": 1112,
+      "best_latency_ms": 1270,
       "sources": [
         "iptv-org 中文"
       ]
@@ -2179,34 +2258,16 @@
       "name": "WXTV 480p",
       "group": "宗教",
       "streams": 1,
-      "best_latency_ms": 951,
+      "best_latency_ms": 802,
       "sources": [
         "iptv-org 中文"
-      ]
-    },
-    {
-      "name": "Hunan Politics & Law Channel",
-      "group": "政府",
-      "streams": 1,
-      "best_latency_ms": 1975,
-      "sources": [
-        "iptv-org 中国"
-      ]
-    },
-    {
-      "name": "四川科教",
-      "group": "数字频道",
-      "streams": 1,
-      "best_latency_ms": 1770,
-      "sources": [
-        "vbskycn IPTV4"
       ]
     },
     {
       "name": "1993年春晚",
       "group": "春晚频道",
       "streams": 1,
-      "best_latency_ms": 673,
+      "best_latency_ms": 458,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2215,7 +2276,7 @@
       "name": "1994年春晚",
       "group": "春晚频道",
       "streams": 1,
-      "best_latency_ms": 447,
+      "best_latency_ms": 451,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2224,7 +2285,7 @@
       "name": "1995年春晚",
       "group": "春晚频道",
       "streams": 1,
-      "best_latency_ms": 434,
+      "best_latency_ms": 439,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2233,7 +2294,7 @@
       "name": "1996年春晚",
       "group": "春晚频道",
       "streams": 1,
-      "best_latency_ms": 430,
+      "best_latency_ms": 416,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2242,7 +2303,7 @@
       "name": "2000年春晚",
       "group": "春晚频道",
       "streams": 1,
-      "best_latency_ms": 421,
+      "best_latency_ms": 288,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2251,7 +2312,7 @@
       "name": "2001年春晚",
       "group": "春晚频道",
       "streams": 1,
-      "best_latency_ms": 430,
+      "best_latency_ms": 276,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2260,7 +2321,7 @@
       "name": "2002年春晚",
       "group": "春晚频道",
       "streams": 1,
-      "best_latency_ms": 414,
+      "best_latency_ms": 278,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2269,7 +2330,7 @@
       "name": "2003年春晚",
       "group": "春晚频道",
       "streams": 1,
-      "best_latency_ms": 410,
+      "best_latency_ms": 267,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2278,7 +2339,7 @@
       "name": "2004年春晚",
       "group": "春晚频道",
       "streams": 1,
-      "best_latency_ms": 401,
+      "best_latency_ms": 271,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2287,7 +2348,7 @@
       "name": "2005年春晚",
       "group": "春晚频道",
       "streams": 1,
-      "best_latency_ms": 241,
+      "best_latency_ms": 246,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2296,7 +2357,7 @@
       "name": "2006年春晚",
       "group": "春晚频道",
       "streams": 1,
-      "best_latency_ms": 171,
+      "best_latency_ms": 204,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2305,7 +2366,7 @@
       "name": "2007年春晚",
       "group": "春晚频道",
       "streams": 1,
-      "best_latency_ms": 365,
+      "best_latency_ms": 191,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2314,7 +2375,7 @@
       "name": "2009年春晚",
       "group": "春晚频道",
       "streams": 1,
-      "best_latency_ms": 366,
+      "best_latency_ms": 171,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2323,7 +2384,7 @@
       "name": "2010年春晚",
       "group": "春晚频道",
       "streams": 1,
-      "best_latency_ms": 285,
+      "best_latency_ms": 125,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2332,7 +2393,7 @@
       "name": "2013年春晚",
       "group": "春晚频道",
       "streams": 1,
-      "best_latency_ms": 271,
+      "best_latency_ms": 96,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2341,7 +2402,7 @@
       "name": "2014年春晚",
       "group": "春晚频道",
       "streams": 1,
-      "best_latency_ms": 269,
+      "best_latency_ms": 92,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2350,16 +2411,16 @@
       "name": "2018年春晚",
       "group": "春晚频道",
       "streams": 1,
-      "best_latency_ms": 289,
+      "best_latency_ms": 81,
       "sources": [
         "vbskycn IPTV4"
       ]
     },
     {
-      "name": "2027-01-01 06:07:55",
+      "name": "2027-01-01 18:08:16",
       "group": "更新时间",
       "streams": 1,
-      "best_latency_ms": 897,
+      "best_latency_ms": 787,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2368,7 +2429,16 @@
       "name": "Global Travel Channel",
       "group": "生活",
       "streams": 1,
-      "best_latency_ms": 467,
+      "best_latency_ms": 339,
+      "sources": [
+        "iptv-org 中国"
+      ]
+    },
+    {
+      "name": "QTV-2",
+      "group": "生活",
+      "streams": 1,
+      "best_latency_ms": 762,
       "sources": [
         "iptv-org 中国"
       ]
@@ -2377,7 +2447,7 @@
       "name": "Yichang Sanxia Travel & Life Channel",
       "group": "生活",
       "streams": 1,
-      "best_latency_ms": 1981,
+      "best_latency_ms": 1196,
       "sources": [
         "iptv-org 中国"
       ]
@@ -2386,7 +2456,7 @@
       "name": "东阳影视生活",
       "group": "电影频道",
       "streams": 1,
-      "best_latency_ms": 1815,
+      "best_latency_ms": 1769,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2395,7 +2465,7 @@
       "name": "倚天屠龙记",
       "group": "电影频道",
       "streams": 1,
-      "best_latency_ms": 1007,
+      "best_latency_ms": 1303,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2404,7 +2474,7 @@
       "name": "刑事侦缉档案",
       "group": "电影频道",
       "streams": 1,
-      "best_latency_ms": 1768,
+      "best_latency_ms": 1852,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2413,7 +2483,7 @@
       "name": "刘德华电影",
       "group": "电影频道",
       "streams": 1,
-      "best_latency_ms": 1651,
+      "best_latency_ms": 1049,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2422,7 +2492,7 @@
       "name": "创世纪",
       "group": "电影频道",
       "streams": 1,
-      "best_latency_ms": 1201,
+      "best_latency_ms": 1207,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2431,7 +2501,7 @@
       "name": "功夫电影",
       "group": "电影频道",
       "streams": 1,
-      "best_latency_ms": 1174,
+      "best_latency_ms": 1228,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2440,7 +2510,7 @@
       "name": "南宁影视娱乐",
       "group": "电影频道",
       "streams": 1,
-      "best_latency_ms": 2479,
+      "best_latency_ms": 1579,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2449,7 +2519,7 @@
       "name": "古天乐电影",
       "group": "电影频道",
       "streams": 1,
-      "best_latency_ms": 1308,
+      "best_latency_ms": 1064,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2458,7 +2528,7 @@
       "name": "周星驰电影",
       "group": "电影频道",
       "streams": 1,
-      "best_latency_ms": 500,
+      "best_latency_ms": 868,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2467,7 +2537,16 @@
       "name": "大唐双龙传",
       "group": "电影频道",
       "streams": 1,
-      "best_latency_ms": 703,
+      "best_latency_ms": 807,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "大时代",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 728,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2476,7 +2555,7 @@
       "name": "天龙八部",
       "group": "电影频道",
       "streams": 1,
-      "best_latency_ms": 1533,
+      "best_latency_ms": 5065,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2485,7 +2564,7 @@
       "name": "妙手仁心",
       "group": "电影频道",
       "streams": 1,
-      "best_latency_ms": 767,
+      "best_latency_ms": 934,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2494,7 +2573,7 @@
       "name": "宇宙科幻合集",
       "group": "电影频道",
       "streams": 1,
-      "best_latency_ms": 943,
+      "best_latency_ms": 842,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2503,7 +2582,7 @@
       "name": "寻秦记",
       "group": "电影频道",
       "streams": 1,
-      "best_latency_ms": 1079,
+      "best_latency_ms": 776,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2512,7 +2591,7 @@
       "name": "封神榜",
       "group": "电影频道",
       "streams": 1,
-      "best_latency_ms": 955,
+      "best_latency_ms": 1221,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2521,7 +2600,7 @@
       "name": "射雕英雄传",
       "group": "电影频道",
       "streams": 1,
-      "best_latency_ms": 1110,
+      "best_latency_ms": 849,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2530,7 +2609,7 @@
       "name": "强森电影",
       "group": "电影频道",
       "streams": 1,
-      "best_latency_ms": 797,
+      "best_latency_ms": 573,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2539,7 +2618,7 @@
       "name": "怪兽电影",
       "group": "电影频道",
       "streams": 1,
-      "best_latency_ms": 698,
+      "best_latency_ms": 529,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2548,373 +2627,13 @@
       "name": "成龙电影",
       "group": "电影频道",
       "streams": 1,
-      "best_latency_ms": 782,
+      "best_latency_ms": 886,
       "sources": [
         "vbskycn IPTV4"
       ]
     },
     {
-      "name": "扫黄先锋",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 957,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "无心法师",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 939,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "末日电影合集",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 1625,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "李连杰电影",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 943,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "林正英电影",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 922,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "枪战电影",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 803,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "楚汉骄雄",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 892,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "武侠电影",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 633,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "沈腾电影",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 950,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "法政先锋",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 1037,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "洗冤录",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 1117,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "浙江教科影视",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 811,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "狄仁杰电影",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 1592,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "玄幻电影",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 817,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "王晶电影",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 1101,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "甄子丹电影",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 995,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "电影丧尸片",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 702,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "电影八点档",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 759,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "电影刘德华",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 411,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "电影功夫片",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 550,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "电影动作电影",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 900,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "电影周星星",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 806,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "电影喜剧专场",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 1502,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "电影嫣然影厅",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 815,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "电影战争片",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 452,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "电影搞笑喜剧",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 1675,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "电影梁家辉",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 958,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "电影犯罪片",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 808,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "电影蜘蛛侠",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 920,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "电影谍战",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 986,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "电影谍战片",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 955,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "电影贺岁",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 1061,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "电影高分动作",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 1290,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "神雕侠侣",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 883,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "罪犯电影",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 1754,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "西游记2",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 991,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "谍战电影",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 761,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "贺岁电影",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 919,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "野蛮亲家",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 871,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "金庸武侠",
-      "group": "电影频道",
-      "streams": 1,
-      "best_latency_ms": 1070,
-      "sources": [
-        "vbskycn IPTV4"
-      ]
-    },
-    {
-      "name": "金枝欲孽",
+      "name": "战争电影",
       "group": "电影频道",
       "streams": 1,
       "best_latency_ms": 1012,
@@ -2923,10 +2642,379 @@
       ]
     },
     {
+      "name": "扫黄先锋",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 1205,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "无心法师",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 977,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "末日电影合集",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 2158,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "李连杰电影",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 1034,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "林正英电影",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 700,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "枪战电影",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 1272,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "楚汉骄雄",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 1769,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "武侠电影",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 1252,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "沈腾电影",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 934,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "法政先锋",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 839,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "洗冤录",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 766,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "浙江教科影视",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 571,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "狄仁杰电影",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 862,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "玄幻电影",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 816,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "王晶电影",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 866,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "甄子丹电影",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 1185,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "电影丧尸片",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 637,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "电影八点档",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 804,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "电影刘德华",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 572,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "电影功夫片",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 483,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "电影动作电影",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 617,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "电影周星星",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 529,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "电影喜剧专场",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 1675,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "电影嫣然影厅",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 944,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "电影战争片",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 537,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "电影搞笑喜剧",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 551,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "电影梁家辉",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 508,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "电影犯罪片",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 536,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "电影蜘蛛侠",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 430,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "电影谍战",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 609,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "电影谍战片",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 418,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "电影贺岁",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 595,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "电影高分动作",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 571,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "神雕侠侣",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 1105,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "罪犯电影",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 738,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "西游记2",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 1327,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "谍战电影",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 469,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "贺岁电影",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 957,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "野蛮亲家",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 960,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "金庸武侠",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 866,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "金枝欲孽",
+      "group": "电影频道",
+      "streams": 1,
+      "best_latency_ms": 786,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
       "name": "鉴证实录",
       "group": "电影频道",
       "streams": 1,
-      "best_latency_ms": 961,
+      "best_latency_ms": 719,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2935,7 +3023,7 @@
       "name": "陀枪师姐",
       "group": "电影频道",
       "streams": 1,
-      "best_latency_ms": 1066,
+      "best_latency_ms": 1049,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2944,7 +3032,7 @@
       "name": "鹿鼎记",
       "group": "电影频道",
       "streams": 1,
-      "best_latency_ms": 455,
+      "best_latency_ms": 973,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2953,7 +3041,7 @@
       "name": "黄渤电影",
       "group": "电影频道",
       "streams": 1,
-      "best_latency_ms": 858,
+      "best_latency_ms": 956,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2962,7 +3050,7 @@
       "name": "东丰",
       "group": "纪录频道",
       "streams": 1,
-      "best_latency_ms": 759,
+      "best_latency_ms": 770,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2971,7 +3059,7 @@
       "name": "之江纪录",
       "group": "纪录频道",
       "streams": 1,
-      "best_latency_ms": 600,
+      "best_latency_ms": 344,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2980,7 +3068,7 @@
       "name": "九台",
       "group": "纪录频道",
       "streams": 1,
-      "best_latency_ms": 899,
+      "best_latency_ms": 500,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2989,7 +3077,7 @@
       "name": "双辽",
       "group": "纪录频道",
       "streams": 1,
-      "best_latency_ms": 711,
+      "best_latency_ms": 654,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -2998,7 +3086,7 @@
       "name": "奎屯汉语",
       "group": "纪录频道",
       "streams": 1,
-      "best_latency_ms": 595,
+      "best_latency_ms": 467,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -3006,8 +3094,8 @@
     {
       "name": "敦化一套",
       "group": "纪录频道",
-      "streams": 1,
-      "best_latency_ms": 763,
+      "streams": 2,
+      "best_latency_ms": 443,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -3016,7 +3104,7 @@
       "name": "柳河",
       "group": "纪录频道",
       "streams": 1,
-      "best_latency_ms": 648,
+      "best_latency_ms": 618,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -3025,7 +3113,7 @@
       "name": "桦甸",
       "group": "纪录频道",
       "streams": 1,
-      "best_latency_ms": 639,
+      "best_latency_ms": 453,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -3034,7 +3122,7 @@
       "name": "江津新闻",
       "group": "纪录频道",
       "streams": 1,
-      "best_latency_ms": 497,
+      "best_latency_ms": 344,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -3043,7 +3131,7 @@
       "name": "汪清",
       "group": "纪录频道",
       "streams": 1,
-      "best_latency_ms": 443,
+      "best_latency_ms": 520,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -3052,7 +3140,7 @@
       "name": "珲春新闻",
       "group": "纪录频道",
       "streams": 1,
-      "best_latency_ms": 709,
+      "best_latency_ms": 674,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -3061,7 +3149,7 @@
       "name": "白山公共",
       "group": "纪录频道",
       "streams": 1,
-      "best_latency_ms": 1837,
+      "best_latency_ms": 635,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -3070,7 +3158,7 @@
       "name": "磐石",
       "group": "纪录频道",
       "streams": 1,
-      "best_latency_ms": 920,
+      "best_latency_ms": 429,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -3079,7 +3167,7 @@
       "name": "舒兰新闻",
       "group": "纪录频道",
       "streams": 1,
-      "best_latency_ms": 575,
+      "best_latency_ms": 598,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -3088,7 +3176,7 @@
       "name": "辉南新闻",
       "group": "纪录频道",
       "streams": 1,
-      "best_latency_ms": 829,
+      "best_latency_ms": 374,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -3097,7 +3185,7 @@
       "name": "通化县",
       "group": "纪录频道",
       "streams": 1,
-      "best_latency_ms": 911,
+      "best_latency_ms": 392,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -3106,7 +3194,7 @@
       "name": "靖宇",
       "group": "纪录频道",
       "streams": 1,
-      "best_latency_ms": 502,
+      "best_latency_ms": 601,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -3115,7 +3203,7 @@
       "name": "龙井",
       "group": "纪录频道",
       "streams": 1,
-      "best_latency_ms": 533,
+      "best_latency_ms": 502,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -3124,7 +3212,7 @@
       "name": "Arirang TV",
       "group": "综合",
       "streams": 1,
-      "best_latency_ms": 268,
+      "best_latency_ms": 216,
       "sources": [
         "iptv-org 中文"
       ]
@@ -3133,7 +3221,7 @@
       "name": "Baicheng TV Geo-blocked",
       "group": "综合",
       "streams": 1,
-      "best_latency_ms": 1594,
+      "best_latency_ms": 955,
       "sources": [
         "iptv-org 中国"
       ]
@@ -3142,7 +3230,7 @@
       "name": "Channel 8 Singapore",
       "group": "综合",
       "streams": 1,
-      "best_latency_ms": 107,
+      "best_latency_ms": 42,
       "sources": [
         "iptv-org 中文"
       ]
@@ -3151,7 +3239,7 @@
       "name": "Chaozhou Public Channel",
       "group": "综合",
       "streams": 1,
-      "best_latency_ms": 453,
+      "best_latency_ms": 328,
       "sources": [
         "iptv-org 中国"
       ]
@@ -3160,7 +3248,7 @@
       "name": "Dragon TV International",
       "group": "综合",
       "streams": 1,
-      "best_latency_ms": 671,
+      "best_latency_ms": 613,
       "sources": [
         "iptv-org 中国"
       ]
@@ -3169,7 +3257,7 @@
       "name": "Guangdong TV America",
       "group": "综合",
       "streams": 1,
-      "best_latency_ms": 163,
+      "best_latency_ms": 57,
       "sources": [
         "iptv-org 中文"
       ]
@@ -3178,7 +3266,7 @@
       "name": "Guangzhou TV",
       "group": "综合",
       "streams": 1,
-      "best_latency_ms": 1525,
+      "best_latency_ms": 1100,
       "sources": [
         "iptv-org 中国"
       ]
@@ -3187,7 +3275,7 @@
       "name": "Guizhou TV",
       "group": "综合",
       "streams": 1,
-      "best_latency_ms": 2727,
+      "best_latency_ms": 1034,
       "sources": [
         "iptv-org 中国"
       ]
@@ -3196,7 +3284,7 @@
       "name": "Hebei TV",
       "group": "综合",
       "streams": 1,
-      "best_latency_ms": 644,
+      "best_latency_ms": 576,
       "sources": [
         "iptv-org 中国"
       ]
@@ -3205,7 +3293,7 @@
       "name": "Hunan Economy Channel",
       "group": "综合",
       "streams": 1,
-      "best_latency_ms": 853,
+      "best_latency_ms": 769,
       "sources": [
         "iptv-org 中国"
       ]
@@ -3214,7 +3302,7 @@
       "name": "Kangba TV",
       "group": "综合",
       "streams": 1,
-      "best_latency_ms": 485,
+      "best_latency_ms": 363,
       "sources": [
         "iptv-org 中国"
       ]
@@ -3223,7 +3311,7 @@
       "name": "Lotus TV",
       "group": "综合",
       "streams": 1,
-      "best_latency_ms": 1625,
+      "best_latency_ms": 1318,
       "sources": [
         "iptv-org 中文"
       ]
@@ -3232,7 +3320,7 @@
       "name": "NTD TV",
       "group": "综合",
       "streams": 1,
-      "best_latency_ms": 309,
+      "best_latency_ms": 202,
       "sources": [
         "iptv-org 中文"
       ]
@@ -3241,7 +3329,7 @@
       "name": "NTD TV Asia-Pacific",
       "group": "综合",
       "streams": 1,
-      "best_latency_ms": 624,
+      "best_latency_ms": 270,
       "sources": [
         "iptv-org 中文"
       ]
@@ -3250,7 +3338,7 @@
       "name": "NTD TV Canada",
       "group": "综合",
       "streams": 1,
-      "best_latency_ms": 528,
+      "best_latency_ms": 221,
       "sources": [
         "iptv-org 中文"
       ]
@@ -3259,7 +3347,7 @@
       "name": "NTD TV Canada West",
       "group": "综合",
       "streams": 1,
-      "best_latency_ms": 503,
+      "best_latency_ms": 230,
       "sources": [
         "iptv-org 中文"
       ]
@@ -3268,7 +3356,7 @@
       "name": "NTD TV China",
       "group": "综合",
       "streams": 1,
-      "best_latency_ms": 442,
+      "best_latency_ms": 169,
       "sources": [
         "iptv-org 中文"
       ]
@@ -3277,7 +3365,7 @@
       "name": "NTD TV West",
       "group": "综合",
       "streams": 1,
-      "best_latency_ms": 354,
+      "best_latency_ms": 281,
       "sources": [
         "iptv-org 中文"
       ]
@@ -3286,7 +3374,7 @@
       "name": "Okey",
       "group": "综合",
       "streams": 1,
-      "best_latency_ms": 315,
+      "best_latency_ms": 185,
       "sources": [
         "iptv-org 中文"
       ]
@@ -3295,7 +3383,7 @@
       "name": "QTV-5",
       "group": "综合",
       "streams": 1,
-      "best_latency_ms": 726,
+      "best_latency_ms": 701,
       "sources": [
         "iptv-org 中国"
       ]
@@ -3304,7 +3392,7 @@
       "name": "Siping TV",
       "group": "综合",
       "streams": 1,
-      "best_latency_ms": 791,
+      "best_latency_ms": 650,
       "sources": [
         "iptv-org 中国"
       ]
@@ -3313,7 +3401,7 @@
       "name": "TV BRICS Chinese",
       "group": "综合",
       "streams": 1,
-      "best_latency_ms": 1646,
+      "best_latency_ms": 1310,
       "sources": [
         "iptv-org 中国"
       ]
@@ -3322,7 +3410,7 @@
       "name": "TV2 Malaysia",
       "group": "综合",
       "streams": 1,
-      "best_latency_ms": 360,
+      "best_latency_ms": 193,
       "sources": [
         "iptv-org 中文"
       ]
@@ -3331,7 +3419,7 @@
       "name": "Taiwan Indigenous TV",
       "group": "综合",
       "streams": 1,
-      "best_latency_ms": 441,
+      "best_latency_ms": 336,
       "sources": [
         "iptv-org 中文"
       ]
@@ -3340,7 +3428,7 @@
       "name": "WCETV Digital Channel 31.8",
       "group": "综合",
       "streams": 1,
-      "best_latency_ms": 198,
+      "best_latency_ms": 38,
       "sources": [
         "iptv-org 中文"
       ]
@@ -3349,7 +3437,7 @@
       "name": "Yanbian Cinese Comprehensive Channel Not 24/7",
       "group": "综合",
       "streams": 1,
-      "best_latency_ms": 2724,
+      "best_latency_ms": 2767,
       "sources": [
         "iptv-org 中国"
       ]
@@ -3358,7 +3446,7 @@
       "name": "Yichang Sanxia General Channel",
       "group": "综合",
       "streams": 1,
-      "best_latency_ms": 2096,
+      "best_latency_ms": 1288,
       "sources": [
         "iptv-org 中国"
       ]
@@ -3367,7 +3455,7 @@
       "name": "笑看风云",
       "group": "解说频道",
       "streams": 1,
-      "best_latency_ms": 1515,
+      "best_latency_ms": 1040,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -3376,7 +3464,16 @@
       "name": "谈判专家",
       "group": "解说频道",
       "streams": 1,
-      "best_latency_ms": 3479,
+      "best_latency_ms": 1301,
+      "sources": [
+        "vbskycn IPTV4"
+      ]
+    },
+    {
+      "name": "音乐欣赏",
+      "group": "音乐频道",
+      "streams": 1,
+      "best_latency_ms": 283,
       "sources": [
         "vbskycn IPTV4"
       ]
@@ -3448,6 +3545,12 @@
       "name": "CETV-2 576p",
       "source": "iptv-org 中国",
       "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub",
+      "name": "CETV-3",
+      "source": "iptv-org 中国",
+      "error": "返回了 JSON，不是视频流"
     },
     {
       "url": "http://39.134.19.68/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8",
@@ -3552,20 +3655,8 @@
       "error": "URLError: <urlopen error timed out>"
     },
     {
-      "url": "http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8",
-      "name": "Harbin Comprehensive News Channel",
-      "source": "iptv-org 中国",
-      "error": "TimeoutError: timed out"
-    },
-    {
       "url": "http://livenew.bingchengxinwen.cn/shpd_sd/sd/live.m3u8",
       "name": "Harbin Lifestyle Channel",
-      "source": "iptv-org 中国",
-      "error": "TimeoutError: timed out"
-    },
-    {
-      "url": "http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8",
-      "name": "Harbin Movie Channel",
       "source": "iptv-org 中国",
       "error": "TimeoutError: timed out"
     },
@@ -3597,13 +3688,19 @@
       "url": "http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8",
       "name": "Hunan News Channel Geo-blocked",
       "source": "iptv-org 中国",
-      "error": "URLError: <urlopen error timed out>"
+      "error": "HTTP 403"
+    },
+    {
+      "url": "https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8?auth_key=1827562234-0-0-3a3362dd1bca568e5559d54214246b2d&extra_key=L5knV2eac1t9qWpBm7xrAnivXAkS6PPtFET3cVPD1uJ9CNJVagjyqkbvFCi261BeJL1hcFhLqBQSMyYb6-cXhEUTjcnI21o0QsWJpQeCib2FBvBy8ArTooN5Pn5uwsYRXNN8MmQtxmjGfTQI24x69QMi3zE3YhoxAOaz5nWy8GA",
+      "name": "Hunan Politics & Law Channel",
+      "source": "iptv-org 中国",
+      "error": "HTTP 403"
     },
     {
       "url": "http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_349.m3u8",
       "name": "Hunan Womens Channel Geo-blocked",
       "source": "iptv-org 中国",
-      "error": "URLError: <urlopen error timed out>"
+      "error": "HTTP 403"
     },
     {
       "url": "http://183.207.248.71/gitv/live1/G_JSCS/G_JSCS",
